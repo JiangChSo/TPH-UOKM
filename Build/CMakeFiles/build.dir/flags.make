@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/tommylz/文档/C++/TPH-UOKM/Header
+CXX_INCLUDES = -I/home/lizzie/Downloads/TPH-UOKM/Header
 
 CXX_FLAGS = -g
 

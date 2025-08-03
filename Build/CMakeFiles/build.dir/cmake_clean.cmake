@@ -1,4 +1,8 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/build.dir/Source/DataAccess.cpp.o"
+  "CMakeFiles/build.dir/Source/DataAccess.cpp.o.d"
+  "CMakeFiles/build.dir/Source/DataShare.cpp.o"
+  "CMakeFiles/build.dir/Source/DataShare.cpp.o.d"
   "CMakeFiles/build.dir/Source/Decryption.cpp.o"
   "CMakeFiles/build.dir/Source/Decryption.cpp.o.d"
   "CMakeFiles/build.dir/Source/Encryption.cpp.o"

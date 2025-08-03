@@ -1,0 +1,117 @@
+*********************************Parameter Setup************************************
+STEAD方案Setup阶段：生成系统参数pp
+安全参数设置：
+  ℓ = 256 (安全参数)
+  n = 10 (密钥服务器数量)
+  t = 6 (门限值)
+  ρ = 1000 (最大MLE密钥请求次数)
+  φ = 5 (最大认证失败次数)
+✓ 双线性对e : G × G → GT 初始化完成
+✓ G群生成元P初始化完成
+密码学原语初始化：
+  ✓ PE: 可重随机化的公钥加密方案 (element_mul)
+  ✓ SE: 一次性对称加密方案 (AES-CBC)
+  ✓ H1: {0,1}* × G → {0,1}^ℓ (SHA-256)
+  ✓ H2: {0,1}* → G (element_from_hash)
+  ✓ H3: {0,1}* → {0,1}^ℓ (SHA-256)
+Initializing dedup index...
+Dedup index initialized at ../Store/dedup_index.bin
+✓ STEAD方案系统参数pp生成完成！
+***********************************KeyGen Phase*************************************
+STEAD方案ServerKeyGen阶段：密钥服务器与云服务器CS生成密钥
+步骤1：用户U在密钥服务器上进行注册...
+✓ 用户主私钥s_eta生成完成
+步骤2：密钥服务器生成用户公钥和密钥分片...
+✓ 用户公钥PKU生成完成
+✓ 用户私钥s_eta已分发给10个密钥服务器
+✓ 密钥服务器公钥生成完成
+步骤3：云服务器CS生成去重相关密钥...
+✓ 去重私钥生成完成
+✓ 去重公钥生成完成
+步骤4：生成基于口令派生的密钥对...
+✓ 基于口令派生的密钥对生成完成
+✓ STEAD方案ServerKeyGen阶段完成！
+✓ 用户U已在10个密钥服务器上成功注册
+✓ 云服务器CS已生成去重相关密钥
+***********************************Data Outsourcing (STEAD Phase 2)*********************************
+File hash computed for deduplication.
+Checking dedup index for file hash...
+将MLE密钥kF在用户公钥PKU下加密...
+✓ MLE密钥kF已加密并存储
+File encrypted with AES-CBC.
+Updating dedup index with new file hash...
+Data outsourcing finished (including dedup and anti-subversion tags).
+***********************************Decryption Phase*********************************
+Succeed to read data from ../Store/CS_store.bin
+Combined signature verifies!
+The recovered plain is: STEAD scheme test file.
+This file will be encrypted and outsourced with deduplication and anti-subversion features.
+✓ Anti-subversion check passed. Data integrity verified.
+***********************************KeyShareUpdate Phase*********************************
+No authorized shares found for Jean Valjean, skip update.
+***********************************KeyServerUpdate Phase*********************************
+***********************************PasswordUpdate Phase*********************************
+SK=583481331404035463465618217584514567674252259181
+SK=630251764658859486887015020112025950716291150711
+P=[43154434519067150898672902490643082781213797929961610234154754676797220374977202333170317174196626317056283596335460650632880751697688636731409959130765875985595047993275779763365477082042598327508819711381968345271314898009801470232846046453584567137186114899863068242005436325101094823637389933751502056916, 183396005511161091201051547571549926746320754465206386725279942919604146343747485766850185217163866179001312399256580667948036047027048664225831471092851288954843678659415380959201385280254041581611013095034358226502013199406966183731754183394088645625789203421672671740991799585703958010313562924298759768723]
+PK=[86624139777317881348037587217869753027160320258775410091855441023841816800927646058875978134190100879437443979747258135858628420630122011069527547215498826897466722001739792874160234448895497438111613251292960907231677929907248355735972498538443562328368406259703187425599571110328662372841025235388363302814, 136898172384866065159654628180654430664295417823807292879720325675774695591903896869361572074434530511001178041338744557511004313720489681261293488729353161107014863351862833427801526105747057333736452736551235448830124961525680180526603686751882241621507366706257187470600172340801381926143209098307805355022]
+Succeed to read data from CS_store.bin
+
+=== Phase 3: 数据访问 ===
+***********************************Data Access Phase*********************************
+原始用户数据访问模式 - 用户: Jean Valjean
+恢复用户密码衍生的公私钥对...
+✓ 密码衍生的公私钥对恢复完成
+向云服务器进行身份认证...
+✓ 用户身份认证成功
+身份认证通过，从云服务器下载密文三元组...
+✓ 成功下载密文三元组
+开始解密数据...
+✓ 数据完整性验证通过
+🎉 用户 Jean Valjean 成功访问自己的数据！
+解密内容: STEAD scheme test file.
+This file will be encrypted and outsourced with deduplication and anti-subversion features.
+
+=== Phase 4: 数据共享 ===
+
+--- 场景2: 数据已外包情况下的数据共享 ---
+***********************************Data Share Phase*********************************
+场景2: 数据已外包到云服务器，分享访问权限
+Sharing data with authorized user: Cosette
+  使用去重私钥为 Cosette 派生共享密钥...
+Saved authorized shares for Cosette to: ../Store/shared_share_Cosette.bin
+Saved common authorized shares to: ../Store/shared_share_for_visitor.bin
+Saved authorized public keys for Cosette to: ../Store/shared_pub_Cosette.bin
+Saved common authorized public keys to: ../Store/shared_pub_for_visitor.bin
+Saved share credential for Cosette to: ../Store/credential_Cosette.bin
+Sharing data with authorized user: Marius
+  使用去重私钥为 Marius 派生共享密钥...
+Saved authorized shares for Marius to: ../Store/shared_share_Marius.bin
+Saved common authorized shares to: ../Store/shared_share_for_visitor.bin
+Saved authorized public keys for Marius to: ../Store/shared_pub_Marius.bin
+Saved common authorized public keys to: ../Store/shared_pub_for_visitor.bin
+Saved share credential for Marius to: ../Store/credential_Marius.bin
+更新云服务器访问控制信息...
+✓ 云服务器访问控制信息已更新
+数据共享过程完成！
+
+--- 场景1: 数据未外包情况下的数据共享 ---
+***********************************Data Share Phase*********************************
+场景1: 数据未外包，直接分享本地数据
+Sharing data with authorized user: Cosette
+  使用原用户主私钥为 Cosette 派生共享密钥...
+Saved authorized shares for Cosette to: ../Store/shared_share_Cosette.bin
+Saved common authorized shares to: ../Store/shared_share_for_visitor.bin
+Saved authorized public keys for Cosette to: ../Store/shared_pub_Cosette.bin
+Saved common authorized public keys to: ../Store/shared_pub_for_visitor.bin
+Saved share credential for Cosette to: ../Store/credential_Cosette.bin
+Sharing data with authorized user: Marius
+  使用原用户主私钥为 Marius 派生共享密钥...
+Saved authorized shares for Marius to: ../Store/shared_share_Marius.bin
+Saved common authorized shares to: ../Store/shared_share_for_visitor.bin
+Saved authorized public keys for Marius to: ../Store/shared_pub_Marius.bin
+Saved common authorized public keys to: ../Store/shared_pub_for_visitor.bin
+Saved share credential for Marius to: ../Store/credential_Marius.bin
+生成本地数据共享凭证...
+✓ 本地数据共享凭证已生成
+数据共享过程完成！

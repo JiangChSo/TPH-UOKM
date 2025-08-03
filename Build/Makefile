@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tommylz/文档/C++/TPH-UOKM
+CMAKE_SOURCE_DIR = /home/lizzie/Downloads/TPH-UOKM
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tommylz/文档/C++/TPH-UOKM/Build
+CMAKE_BINARY_DIR = /home/lizzie/Downloads/TPH-UOKM/Build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles /home/tommylz/文档/C++/TPH-UOKM/Build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles /home/lizzie/Downloads/TPH-UOKM/Build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -128,6 +128,54 @@ build: cmake_check_build_system
 build/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/build.dir/build.make CMakeFiles/build.dir/build
 .PHONY : build/fast
+
+Source/DataAccess.o: Source/DataAccess.cpp.o
+.PHONY : Source/DataAccess.o
+
+# target to build an object file
+Source/DataAccess.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/build.dir/build.make CMakeFiles/build.dir/Source/DataAccess.cpp.o
+.PHONY : Source/DataAccess.cpp.o
+
+Source/DataAccess.i: Source/DataAccess.cpp.i
+.PHONY : Source/DataAccess.i
+
+# target to preprocess a source file
+Source/DataAccess.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/build.dir/build.make CMakeFiles/build.dir/Source/DataAccess.cpp.i
+.PHONY : Source/DataAccess.cpp.i
+
+Source/DataAccess.s: Source/DataAccess.cpp.s
+.PHONY : Source/DataAccess.s
+
+# target to generate assembly for a file
+Source/DataAccess.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/build.dir/build.make CMakeFiles/build.dir/Source/DataAccess.cpp.s
+.PHONY : Source/DataAccess.cpp.s
+
+Source/DataShare.o: Source/DataShare.cpp.o
+.PHONY : Source/DataShare.o
+
+# target to build an object file
+Source/DataShare.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/build.dir/build.make CMakeFiles/build.dir/Source/DataShare.cpp.o
+.PHONY : Source/DataShare.cpp.o
+
+Source/DataShare.i: Source/DataShare.cpp.i
+.PHONY : Source/DataShare.i
+
+# target to preprocess a source file
+Source/DataShare.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/build.dir/build.make CMakeFiles/build.dir/Source/DataShare.cpp.i
+.PHONY : Source/DataShare.cpp.i
+
+Source/DataShare.s: Source/DataShare.cpp.s
+.PHONY : Source/DataShare.s
+
+# target to generate assembly for a file
+Source/DataShare.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/build.dir/build.make CMakeFiles/build.dir/Source/DataShare.cpp.s
+.PHONY : Source/DataShare.cpp.s
 
 Source/Decryption.o: Source/Decryption.cpp.o
 .PHONY : Source/Decryption.o
@@ -330,6 +378,12 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... build"
+	@echo "... Source/DataAccess.o"
+	@echo "... Source/DataAccess.i"
+	@echo "... Source/DataAccess.s"
+	@echo "... Source/DataShare.o"
+	@echo "... Source/DataShare.i"
+	@echo "... Source/DataShare.s"
 	@echo "... Source/Decryption.o"
 	@echo "... Source/Decryption.i"
 	@echo "... Source/Decryption.s"

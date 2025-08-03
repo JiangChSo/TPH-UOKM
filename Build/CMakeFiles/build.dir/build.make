@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tommylz/文档/C++/TPH-UOKM
+CMAKE_SOURCE_DIR = /home/lizzie/Downloads/TPH-UOKM
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tommylz/文档/C++/TPH-UOKM/Build
+CMAKE_BINARY_DIR = /home/lizzie/Downloads/TPH-UOKM/Build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/build.dir/depend.make
@@ -72,114 +72,142 @@ include CMakeFiles/build.dir/flags.make
 CMakeFiles/build.dir/main.cpp.o: CMakeFiles/build.dir/flags.make
 CMakeFiles/build.dir/main.cpp.o: ../main.cpp
 CMakeFiles/build.dir/main.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/build.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/main.cpp.o -MF CMakeFiles/build.dir/main.cpp.o.d -o CMakeFiles/build.dir/main.cpp.o -c /home/tommylz/文档/C++/TPH-UOKM/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/build.dir/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/main.cpp.o -MF CMakeFiles/build.dir/main.cpp.o.d -o CMakeFiles/build.dir/main.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/main.cpp
 
 CMakeFiles/build.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tommylz/文档/C++/TPH-UOKM/main.cpp > CMakeFiles/build.dir/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/main.cpp > CMakeFiles/build.dir/main.cpp.i
 
 CMakeFiles/build.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tommylz/文档/C++/TPH-UOKM/main.cpp -o CMakeFiles/build.dir/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/main.cpp -o CMakeFiles/build.dir/main.cpp.s
 
 CMakeFiles/build.dir/Source/PublicParam.cpp.o: CMakeFiles/build.dir/flags.make
 CMakeFiles/build.dir/Source/PublicParam.cpp.o: ../Source/PublicParam.cpp
 CMakeFiles/build.dir/Source/PublicParam.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/build.dir/Source/PublicParam.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/PublicParam.cpp.o -MF CMakeFiles/build.dir/Source/PublicParam.cpp.o.d -o CMakeFiles/build.dir/Source/PublicParam.cpp.o -c /home/tommylz/文档/C++/TPH-UOKM/Source/PublicParam.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/build.dir/Source/PublicParam.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/PublicParam.cpp.o -MF CMakeFiles/build.dir/Source/PublicParam.cpp.o.d -o CMakeFiles/build.dir/Source/PublicParam.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/Source/PublicParam.cpp
 
 CMakeFiles/build.dir/Source/PublicParam.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/Source/PublicParam.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tommylz/文档/C++/TPH-UOKM/Source/PublicParam.cpp > CMakeFiles/build.dir/Source/PublicParam.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/Source/PublicParam.cpp > CMakeFiles/build.dir/Source/PublicParam.cpp.i
 
 CMakeFiles/build.dir/Source/PublicParam.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/Source/PublicParam.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tommylz/文档/C++/TPH-UOKM/Source/PublicParam.cpp -o CMakeFiles/build.dir/Source/PublicParam.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/Source/PublicParam.cpp -o CMakeFiles/build.dir/Source/PublicParam.cpp.s
 
 CMakeFiles/build.dir/Source/KeyGen.cpp.o: CMakeFiles/build.dir/flags.make
 CMakeFiles/build.dir/Source/KeyGen.cpp.o: ../Source/KeyGen.cpp
 CMakeFiles/build.dir/Source/KeyGen.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/build.dir/Source/KeyGen.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/KeyGen.cpp.o -MF CMakeFiles/build.dir/Source/KeyGen.cpp.o.d -o CMakeFiles/build.dir/Source/KeyGen.cpp.o -c /home/tommylz/文档/C++/TPH-UOKM/Source/KeyGen.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/build.dir/Source/KeyGen.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/KeyGen.cpp.o -MF CMakeFiles/build.dir/Source/KeyGen.cpp.o.d -o CMakeFiles/build.dir/Source/KeyGen.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/Source/KeyGen.cpp
 
 CMakeFiles/build.dir/Source/KeyGen.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/Source/KeyGen.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tommylz/文档/C++/TPH-UOKM/Source/KeyGen.cpp > CMakeFiles/build.dir/Source/KeyGen.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/Source/KeyGen.cpp > CMakeFiles/build.dir/Source/KeyGen.cpp.i
 
 CMakeFiles/build.dir/Source/KeyGen.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/Source/KeyGen.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tommylz/文档/C++/TPH-UOKM/Source/KeyGen.cpp -o CMakeFiles/build.dir/Source/KeyGen.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/Source/KeyGen.cpp -o CMakeFiles/build.dir/Source/KeyGen.cpp.s
 
 CMakeFiles/build.dir/Source/Decryption.cpp.o: CMakeFiles/build.dir/flags.make
 CMakeFiles/build.dir/Source/Decryption.cpp.o: ../Source/Decryption.cpp
 CMakeFiles/build.dir/Source/Decryption.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/build.dir/Source/Decryption.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/Decryption.cpp.o -MF CMakeFiles/build.dir/Source/Decryption.cpp.o.d -o CMakeFiles/build.dir/Source/Decryption.cpp.o -c /home/tommylz/文档/C++/TPH-UOKM/Source/Decryption.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/build.dir/Source/Decryption.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/Decryption.cpp.o -MF CMakeFiles/build.dir/Source/Decryption.cpp.o.d -o CMakeFiles/build.dir/Source/Decryption.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/Source/Decryption.cpp
 
 CMakeFiles/build.dir/Source/Decryption.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/Source/Decryption.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tommylz/文档/C++/TPH-UOKM/Source/Decryption.cpp > CMakeFiles/build.dir/Source/Decryption.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/Source/Decryption.cpp > CMakeFiles/build.dir/Source/Decryption.cpp.i
 
 CMakeFiles/build.dir/Source/Decryption.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/Source/Decryption.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tommylz/文档/C++/TPH-UOKM/Source/Decryption.cpp -o CMakeFiles/build.dir/Source/Decryption.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/Source/Decryption.cpp -o CMakeFiles/build.dir/Source/Decryption.cpp.s
 
 CMakeFiles/build.dir/Source/Encryption.cpp.o: CMakeFiles/build.dir/flags.make
 CMakeFiles/build.dir/Source/Encryption.cpp.o: ../Source/Encryption.cpp
 CMakeFiles/build.dir/Source/Encryption.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/build.dir/Source/Encryption.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/Encryption.cpp.o -MF CMakeFiles/build.dir/Source/Encryption.cpp.o.d -o CMakeFiles/build.dir/Source/Encryption.cpp.o -c /home/tommylz/文档/C++/TPH-UOKM/Source/Encryption.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/build.dir/Source/Encryption.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/Encryption.cpp.o -MF CMakeFiles/build.dir/Source/Encryption.cpp.o.d -o CMakeFiles/build.dir/Source/Encryption.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/Source/Encryption.cpp
 
 CMakeFiles/build.dir/Source/Encryption.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/Source/Encryption.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tommylz/文档/C++/TPH-UOKM/Source/Encryption.cpp > CMakeFiles/build.dir/Source/Encryption.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/Source/Encryption.cpp > CMakeFiles/build.dir/Source/Encryption.cpp.i
 
 CMakeFiles/build.dir/Source/Encryption.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/Source/Encryption.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tommylz/文档/C++/TPH-UOKM/Source/Encryption.cpp -o CMakeFiles/build.dir/Source/Encryption.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/Source/Encryption.cpp -o CMakeFiles/build.dir/Source/Encryption.cpp.s
 
 CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o: CMakeFiles/build.dir/flags.make
 CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o: ../Source/KeyServerUpdate.cpp
 CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o -MF CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o.d -o CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o -c /home/tommylz/文档/C++/TPH-UOKM/Source/KeyServerUpdate.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o -MF CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o.d -o CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/Source/KeyServerUpdate.cpp
 
 CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tommylz/文档/C++/TPH-UOKM/Source/KeyServerUpdate.cpp > CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/Source/KeyServerUpdate.cpp > CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.i
 
 CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tommylz/文档/C++/TPH-UOKM/Source/KeyServerUpdate.cpp -o CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/Source/KeyServerUpdate.cpp -o CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.s
 
 CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o: CMakeFiles/build.dir/flags.make
 CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o: ../Source/KeyShareUpdate.cpp
 CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o -MF CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o.d -o CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o -c /home/tommylz/文档/C++/TPH-UOKM/Source/KeyShareUpdate.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o -MF CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o.d -o CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/Source/KeyShareUpdate.cpp
 
 CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tommylz/文档/C++/TPH-UOKM/Source/KeyShareUpdate.cpp > CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/Source/KeyShareUpdate.cpp > CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.i
 
 CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tommylz/文档/C++/TPH-UOKM/Source/KeyShareUpdate.cpp -o CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/Source/KeyShareUpdate.cpp -o CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.s
 
 CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o: CMakeFiles/build.dir/flags.make
 CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o: ../Source/PasswordUpdate.cpp
 CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o -MF CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o.d -o CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o -c /home/tommylz/文档/C++/TPH-UOKM/Source/PasswordUpdate.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o -MF CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o.d -o CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/Source/PasswordUpdate.cpp
 
 CMakeFiles/build.dir/Source/PasswordUpdate.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/Source/PasswordUpdate.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tommylz/文档/C++/TPH-UOKM/Source/PasswordUpdate.cpp > CMakeFiles/build.dir/Source/PasswordUpdate.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/Source/PasswordUpdate.cpp > CMakeFiles/build.dir/Source/PasswordUpdate.cpp.i
 
 CMakeFiles/build.dir/Source/PasswordUpdate.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/Source/PasswordUpdate.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tommylz/文档/C++/TPH-UOKM/Source/PasswordUpdate.cpp -o CMakeFiles/build.dir/Source/PasswordUpdate.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/Source/PasswordUpdate.cpp -o CMakeFiles/build.dir/Source/PasswordUpdate.cpp.s
+
+CMakeFiles/build.dir/Source/DataAccess.cpp.o: CMakeFiles/build.dir/flags.make
+CMakeFiles/build.dir/Source/DataAccess.cpp.o: ../Source/DataAccess.cpp
+CMakeFiles/build.dir/Source/DataAccess.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/build.dir/Source/DataAccess.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/DataAccess.cpp.o -MF CMakeFiles/build.dir/Source/DataAccess.cpp.o.d -o CMakeFiles/build.dir/Source/DataAccess.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/Source/DataAccess.cpp
+
+CMakeFiles/build.dir/Source/DataAccess.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/Source/DataAccess.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/Source/DataAccess.cpp > CMakeFiles/build.dir/Source/DataAccess.cpp.i
+
+CMakeFiles/build.dir/Source/DataAccess.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/Source/DataAccess.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/Source/DataAccess.cpp -o CMakeFiles/build.dir/Source/DataAccess.cpp.s
+
+CMakeFiles/build.dir/Source/DataShare.cpp.o: CMakeFiles/build.dir/flags.make
+CMakeFiles/build.dir/Source/DataShare.cpp.o: ../Source/DataShare.cpp
+CMakeFiles/build.dir/Source/DataShare.cpp.o: CMakeFiles/build.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/build.dir/Source/DataShare.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/build.dir/Source/DataShare.cpp.o -MF CMakeFiles/build.dir/Source/DataShare.cpp.o.d -o CMakeFiles/build.dir/Source/DataShare.cpp.o -c /home/lizzie/Downloads/TPH-UOKM/Source/DataShare.cpp
+
+CMakeFiles/build.dir/Source/DataShare.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/build.dir/Source/DataShare.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lizzie/Downloads/TPH-UOKM/Source/DataShare.cpp > CMakeFiles/build.dir/Source/DataShare.cpp.i
+
+CMakeFiles/build.dir/Source/DataShare.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/build.dir/Source/DataShare.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lizzie/Downloads/TPH-UOKM/Source/DataShare.cpp -o CMakeFiles/build.dir/Source/DataShare.cpp.s
 
 # Object files for target build
 build_OBJECTS = \
@@ -190,7 +218,9 @@ build_OBJECTS = \
 "CMakeFiles/build.dir/Source/Encryption.cpp.o" \
 "CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o" \
 "CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o" \
-"CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o"
+"CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o" \
+"CMakeFiles/build.dir/Source/DataAccess.cpp.o" \
+"CMakeFiles/build.dir/Source/DataShare.cpp.o"
 
 # External object files for target build
 build_EXTERNAL_OBJECTS =
@@ -203,9 +233,11 @@ build: CMakeFiles/build.dir/Source/Encryption.cpp.o
 build: CMakeFiles/build.dir/Source/KeyServerUpdate.cpp.o
 build: CMakeFiles/build.dir/Source/KeyShareUpdate.cpp.o
 build: CMakeFiles/build.dir/Source/PasswordUpdate.cpp.o
+build: CMakeFiles/build.dir/Source/DataAccess.cpp.o
+build: CMakeFiles/build.dir/Source/DataShare.cpp.o
 build: CMakeFiles/build.dir/build.make
 build: CMakeFiles/build.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable build"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable build"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/build.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -217,6 +249,6 @@ CMakeFiles/build.dir/clean:
 .PHONY : CMakeFiles/build.dir/clean
 
 CMakeFiles/build.dir/depend:
-	cd /home/tommylz/文档/C++/TPH-UOKM/Build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tommylz/文档/C++/TPH-UOKM /home/tommylz/文档/C++/TPH-UOKM /home/tommylz/文档/C++/TPH-UOKM/Build /home/tommylz/文档/C++/TPH-UOKM/Build /home/tommylz/文档/C++/TPH-UOKM/Build/CMakeFiles/build.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/lizzie/Downloads/TPH-UOKM/Build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/lizzie/Downloads/TPH-UOKM /home/lizzie/Downloads/TPH-UOKM /home/lizzie/Downloads/TPH-UOKM/Build /home/lizzie/Downloads/TPH-UOKM/Build /home/lizzie/Downloads/TPH-UOKM/Build/CMakeFiles/build.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/build.dir/depend
 

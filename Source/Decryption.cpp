@@ -24,6 +24,7 @@ void Decryption(char *pw)
 {
 	cout << "***********************************Decryption Phase*********************************" << endl;
     
+    // 步骤1：读取密文数据
     element_t R;
     element_init_G1(R, pairing);
 
@@ -32,17 +33,19 @@ void Decryption(char *pw)
 
     string cipher;
 
-    if (loadDataFromBinFile(R, tau, cipher, "../Store/CS_store.bin"))
+    // 读取密文数据
+    string cipherFilePath = "../Store/CS_store.bin";
+    if (loadDataFromBinFile(R, tau, cipher, cipherFilePath.c_str()))
     {
-        cerr << "Succeed to read data from CS_store.bin" << endl;
+        cerr << "Succeed to read data from " << cipherFilePath << endl;
     }
     else
     {
-        cerr << "Failed to read data from CS_store.bin" << endl;
+        cerr << "Failed to read data from " << cipherFilePath << endl;
+        return;
     }
 
-    /**************************************************************************************************/
-
+    // 步骤2：验证签名（复用原有逻辑）
     element_t beta;
     element_init_Zr(beta, pairing);
     element_random(beta);
@@ -54,12 +57,10 @@ void Decryption(char *pw)
     element_t h_2;
     element_init_G1(h_2, pairing);
     element_from_hash(h_2, pw, strlen(pw));
-    // element_printf("h_2=%B\n", h_2);
 
     element_t blind_pw;
     element_init_G1(blind_pw, pairing);
     element_pow_zn(blind_pw, h_2, beta);
-    // element_printf("The blinded password is %B\n", blind_pw);
 
     element_t shares[t + 1];
     for (int i = 1; i <= t; i++)
@@ -67,38 +68,13 @@ void Decryption(char *pw)
         element_init_Zr(shares[i], pairing);
     }
     load_keys_from_file(shares, "../Store/shared_secret_key.bin");
-    // for (int i = 1; i <= t; i++)
-    // {
-    //     element_printf("the %dth share is %B\n", i, shares[i]);
-    // }
 
     element_t sigma_eta[t + 1];
     for (int i = 1; i <= t; i++)
     {
         element_init_G1(sigma_eta[i], pairing);
         element_pow_zn(sigma_eta[i], blind_pw, shares[i]);
-        // element_printf("the %dth share is %B\n", i, shares[i]);
-        // element_printf("The blinded password is %B\n", blind_pw);
-        // element_printf("The sigma_eta[i] is %B\n", sigma_eta[i]);
     }
-
-    // element_t h_2_inverse;
-    // element_init_G1(h_2_inverse, pairing);
-    // element_invert(h_2_inverse, h_2);
-
-    // element_t newshares[t + 1];
-    // for (int i = 1; i <= t; i++)
-    // {
-    //     element_init_Zr(newshares[i], pairing);
-    //     element_mul(newshares[i], sigma_eta[i], h_2_inverse);
-    //     element_mul(newshares[i], newshares[i], beta_inverse);
-    // }
-
-    // element_t s_eta;
-    // element_init_Zr(s_eta, pairing);
-    
-    // secretRecover(s_eta, newshares);
-    // element_printf("The recovered secret is %B\n", s_eta);
 
     element_t shared_public_key[t + 1];
     for (int i = 1; i <= t; i++)
@@ -146,47 +122,66 @@ void Decryption(char *pw)
         cout << "Combined signature verifies!" << endl;
     }    
 
-    // Transform element_t to char*
-    char sigma_str[1024];
-    element_snprint(sigma_str, sizeof(sigma), sigma);
-    char *input = new char[strlen(pw) + strlen(sigma_str) + 1];
-    strcpy(input, pw);
-    strcat(input, sigma_str);
+    // 步骤3：使用STEAD方案的密钥生成方式（与加密时一致）
+    // 计算文件哈希（与加密时相同）
+    element_t fileHash;
+    element_init_G1(fileHash, pairing);
+    computeFileHash("../testfile.txt", fileHash);
 
-    // Computes the password-derived key
-    element_t SK;
-    element_init_Zr(SK, pairing);
-    element_from_hash(SK, input, strlen(input));
-    // element_printf("SK=%B\n", SK);
+    // 加载去重私钥
+    element_t dedup_secret;
+    element_init_Zr(dedup_secret, pairing);
+    load_keyi_from_file(dedup_secret, "../Store/dedup_secret.bin");
 
-    element_t h_input;
-    element_init_G1(h_input, pairing);
-    element_pow_zn(h_input, R, SK);
-    // element_printf("The input is %B\n", h_input);
+    // 生成密钥材料（与加密时相同）
+    element_t keyMaterial;
+    element_init_G1(keyMaterial, pairing);
+    element_pow_zn(keyMaterial, fileHash, dedup_secret);
 
-    // Transform element_t to char*
-    char h_input_str[1024];
-    element_snprint(h_input_str, sizeof(h_input), h_input);
-    // cout << "h_input_str" << h_input_str << endl;
-    
-    element_t ek;
-    element_init_Zr(ek, pairing);
-    element_from_hash(ek, h_input_str, strlen(h_input_str));
-    // element_printf("The ek is %B\n", ek);
-    
-    char ek_str[1024];
-    element_snprint(ek_str, 33, ek);
-    // cout << "ek_str: " << ek_str << endl;
-   
-    // Generate the symmetric key and encrypt
+    // 转换为AES密钥（与加密时相同）
+    char keyStr[1024];
+    element_snprint(keyStr, sizeof(keyStr), keyMaterial);
     CryptoPP::byte ek_aes[16];
-    CryptoPP::StringSource(ek_str, true, new CryptoPP::HexDecoder(new CryptoPP::ArraySink(ek_aes, 16)));
+    CryptoPP::StringSource(keyStr, true, new CryptoPP::HexDecoder(new CryptoPP::ArraySink(ek_aes, 16)));
 
-    AutoSeededRandomPool dsk_prng;
+    // 步骤4：解密
     CryptoPP::byte iv[16];
     CryptoPP::FileSource fileSource("../Store/iv.bin", true, new CryptoPP::ArraySink(iv, sizeof(iv)));
 
     string plain;
     aes_CBC_Dec(cipher, ek_aes, iv, plain);
     cout << "The recovered plain is: " << plain << endl;
+
+    // 步骤5：验证tau标签（抗颠覆验证）
+    element_t computed_tau;
+    element_init_Zr(computed_tau, pairing);
+    element_from_hash(computed_tau, (void*)cipher.c_str(), cipher.size());
+    
+    if (!element_cmp(tau, computed_tau)) {
+        cout << "✓ Anti-subversion check passed. Data integrity verified." << endl;
+    } else {
+        cout << "❌ Anti-subversion check failed. Data may be tampered!" << endl;
+    }
+
+    // 清理资源
+    element_clear(fileHash);
+    element_clear(dedup_secret);
+    element_clear(keyMaterial);
+    element_clear(R);
+    element_clear(tau);
+    element_clear(beta);
+    element_clear(beta_inverse);
+    element_clear(h_2);
+    element_clear(blind_pw);
+    element_clear(sum);
+    element_clear(sigma);
+    element_clear(user_public_key);
+    element_clear(tmp1);
+    element_clear(tmp2);
+    element_clear(computed_tau);
+    for (int i = 1; i <= t; i++) {
+        element_clear(shares[i]);
+        element_clear(sigma_eta[i]);
+        element_clear(shared_public_key[i]);
+    }
 }

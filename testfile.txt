@@ -1,0 +1,2 @@
+STEAD scheme test file.
+This file will be encrypted and outsourced with deduplication and anti-subversion features.
